@@ -5,13 +5,13 @@ Official Homebrew Cask tap for **LazyCoffee TOTP** (v3.6.0) — Zero-knowledge 2
 ## Install
 
 ```bash
-brew install --cask elantion/tap/lazycoffee
+brew install --cask lazycoffee/tap/lazycoffee
 ```
 
 Or tap first and install:
 
 ```bash
-brew tap elantion/tap
+brew tap lazycoffee/tap
 brew install --cask lazycoffee
 ```
 
