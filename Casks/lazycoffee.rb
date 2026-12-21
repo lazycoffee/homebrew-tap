@@ -1,9 +1,9 @@
 cask "lazycoffee" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.4.4"
-  sha256 arm:   "90de18e3722e7d41e5877f2448dd55a7ea88e152295878689dad9c57c27975f8",
-         intel: "7d0addfabad69ec2582c979c181d67960f226677c2f7b4f8894b2f12ba101971"
+  version "3.6.0"
+  sha256 arm:   "c1421a4ef07c0ea7238df94f3cd531afed70ab3f05a27f678d0dc4184d0be68e",
+         intel: "93017c06142a719f737d56645c6e52847662776f5e083d0111cadfb00826c65f"
 
   url "https://cdn.lazycoffee.com/releases/v#{version}/LazyCoffee-TOTP-macOS-#{arch}.dmg"
   name "LazyCoffee TOTP"
