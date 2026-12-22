@@ -1,6 +1,6 @@
 # LazyCoffee TOTP Homebrew Tap
 
-Official Homebrew Cask tap for **LazyCoffee TOTP** (v3.6.0) — Zero-knowledge 2FA Authenticator, Passkeys, Password Vault, and Human-in-the-Loop AI Credential Broker.
+Official Homebrew Cask tap for **LazyCoffee TOTP** (v3.7.0) — Zero-knowledge 2FA Authenticator, Passkeys, Password Vault, and Human-in-the-Loop AI Credential Broker.
 
 ## Install
 
