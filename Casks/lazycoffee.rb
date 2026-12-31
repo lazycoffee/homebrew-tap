@@ -1,13 +1,13 @@
 cask "lazycoffee" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.7.0"
-  sha256 arm:   "1a1eb2c98f88495236d497ab3f203b22a2f1e4eb91299887afd2aeb36a5ad480",
-         intel: "659dc8785c44091932c642291aa6246f4ebd2444de0d18ad1e7db71cc4a4fc2e"
+  version "3.9.2"
+  sha256 arm:   "8e93ecac8c7882d5e30b2bb92803b853ad241ea9f5ab2bb76f16380fc45dc8f0",
+         intel: "46d23e2c0410ecf2f2cafc28393a823c6ac24f1c3583d3afe153de0cf8b9352c"
 
-  url "https://cdn.lazycoffee.com/releases/v#{version}/LazyCoffee-TOTP-macOS-#{arch}.dmg"
-  name "LazyCoffee TOTP"
-  desc "Zero-knowledge 2FA authenticator, password vault, and AI Agent credential broker"
+  url "https://cdn.lazycoffee.com/releases/v#{version}/LazyCoffee-macOS-#{arch}.dmg"
+  name "LazyCoffee"
+  desc "Password, passkey and 2FA code manager"
   homepage "https://www.lazycoffee.com/en"
 
   livecheck do
@@ -19,7 +19,7 @@ cask "lazycoffee" do
 
   depends_on macos: :monterey
 
-  app "LazyCoffee TOTP.app"
+  app "LazyCoffee.app"
 
   zap trash: [
     "~/Library/Application Support/com.lazycoffee.totp",
